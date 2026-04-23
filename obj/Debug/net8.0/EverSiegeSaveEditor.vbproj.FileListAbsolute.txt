@@ -1,0 +1,14 @@
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\obj\Debug\net8.0\EverSiegeSaveEditor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\obj\Debug\net8.0\EverSiegeSaveEditor.AssemblyInfoInputs.cache
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\obj\Debug\net8.0\EverSiegeSaveEditor.AssemblyInfo.vb
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\obj\Debug\net8.0\EverSiegeSaveEditor.vbproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\bin\Debug\net8.0\EverSiegeSaveEditor.exe
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\bin\Debug\net8.0\EverSiegeSaveEditor.deps.json
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\bin\Debug\net8.0\EverSiegeSaveEditor.runtimeconfig.json
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\bin\Debug\net8.0\EverSiegeSaveEditor.dll
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\bin\Debug\net8.0\EverSiegeSaveEditor.pdb
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\obj\Debug\net8.0\EverSiegeSaveEditor.dll
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\obj\Debug\net8.0\refint\EverSiegeSaveEditor.dll
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\obj\Debug\net8.0\EverSiegeSaveEditor.pdb
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\obj\Debug\net8.0\EverSiegeSaveEditor.genruntimeconfig.cache
+C:\Users\Owner\Desktop\EverSiege_Save_Editor\obj\Debug\net8.0\ref\EverSiegeSaveEditor.dll
